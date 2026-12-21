@@ -20,7 +20,7 @@
 
 ### 1. Исходные данные — `raw`
 
-[raw.py](scripts/raw.py) загружает два источника без расчёта аналитических показателей.
+[raw.py]([scripts/raw.py](https://github.com/Svetlana-Kostenko/de-project-sprint-7/blob/main/src/scripts/raw.py)) загружает два источника без расчёта аналитических показателей.
 
 | Каталог | Источник | Содержание |
 |---|---|---|
